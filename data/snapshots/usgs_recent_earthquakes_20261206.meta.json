@@ -1,0 +1,13 @@
+{
+  "badge": "VERIFIED",
+  "byte_size": 6564,
+  "content_sha256": "bc8f853092a1ad1393a42f2afa28ccda133c8ae01da6484109cd30b08bb79744",
+  "dataset": "usgs_recent_earthquakes",
+  "fetched_at": "2026-12-06T11:49:36.039913Z",
+  "provenance_stamp": "USGS Earthquake Catalog@VERIFIED",
+  "retrieved_at": "2026-12-06T11:49:36.040209+00:00",
+  "row_count": 3,
+  "snapshot_date": "20261206",
+  "source": "USGS Earthquake Catalog",
+  "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query"
+}
