@@ -1,0 +1,13 @@
+{
+  "badge": "VERIFIED",
+  "byte_size": 266,
+  "content_sha256": "d5f0e1d7fb655691494833da57f3dbce0cb948b8a67c7fdcc514634220928472",
+  "dataset": "cpsc_recalls",
+  "fetched_at": "2026-12-10T18:04:48.110995Z",
+  "provenance_stamp": "CPSC SaferProducts@VERIFIED",
+  "retrieved_at": "2026-12-10T18:04:48.111248+00:00",
+  "row_count": 1,
+  "snapshot_date": "20261210",
+  "source": "CPSC SaferProducts",
+  "source_url": "https://www.saferproducts.gov/"
+}
