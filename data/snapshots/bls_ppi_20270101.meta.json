@@ -1,0 +1,13 @@
+{
+  "badge": "VERIFIED",
+  "byte_size": 292,
+  "content_sha256": "da878ab084be7945e38fd65e249a7255f18a4ab2907d454f1c11ec1c708003ed",
+  "dataset": "bls_ppi",
+  "fetched_at": "2027-01-01T10:59:15.264331Z",
+  "provenance_stamp": "BLS PPI@VERIFIED",
+  "retrieved_at": "2027-01-01T10:59:15.264674+00:00",
+  "row_count": 8,
+  "snapshot_date": "20270101",
+  "source": "BLS PPI",
+  "source_url": "https://www.bls.gov/ppi/"
+}
